@@ -1,0 +1,16 @@
+case,quantity,this_work,paper,deviation,criterion,verdict
+4.1 single fibre,Ry peak (N),4.871,5.35,-9.0%,<=10%,pass
+4.1 single fibre,t at peak (s),2000,1850,+8.1%,<=15%,pass
+4.1 single fibre,Ry at t=7000 s (N),0.103,0.15,-31%,qualitative,trend ok
+4.1 single fibre,phi_max at 2000 s,0.0328,0.029 (Fig.5c),+13%,qualitative,same order
+4.2 multi-fibre SA,Ry peak (N),24.19,26.04,-7.1%,<=10%,pass
+4.2 multi-fibre SA,mean C at end of drying (%),0.000,0.829,-100%,-,not adopted (drying boundary per text)
+4.3 SENT MA,plateau Ry before loading (N),19.66,18.7,+5.1%,<=10%,pass
+4.3 SENT NM,Ry peak (N),14.07,24-26,-43..-46%,<=10%,FAIL
+4.3 SENT MA,Ry peak (N),13.64,24-26,-45%,<=10%,FAIL (MA<NM ok)
+4.3 SENT MD,Ry peak (N),14.07,~24-26,-43%,<=10%,FAIL
+4.3 SENT all,Ry at delta=0.04 mm (N),0.0016-0.0025,~0,-,qualitative,pass
+4.3 sensibility,Ry peak with Gc_int=1.02 (N),22.83,24-26,-5..-12%,-,after inversion
+4.4 meso laminate,max horizontal elongation (mm),0.628,0.63,-0.3%,<=10%,pass
+4.5 macro laminate,max horizontal elongation (mm),0.663,0.61,+8.6%,<=10%,pass
+4.5 macro laminate,phi(0deg)/phi(90deg) at end,0.0396/0.0367,0deg heavier than 90deg,-,qualitative,trend ok
