@@ -2,7 +2,7 @@
 
 > 把"一句话发起仿真"变成"过程可审计、结果可复核"的工程交付。
 >
-> **状态：内测中，下载即将开放。** 架构技术报告已公开，见 [`docs/architecture.md`](architecture.md)。
+> **状态：内测中，下载即将开放。** 架构技术报告已公开，见 [`docs/architecture.md`](docs/architecture.md)。
 
 ![status](https://img.shields.io/badge/status-private%20beta-orange)
 ![license](https://img.shields.io/badge/license-proprietary-lightgrey)
@@ -20,7 +20,7 @@
 - **可审计交付**：执行块流式可见、失败带下一步、报告可追溯、发布包签名校验；
 - **受限自进化**：允许任务内造工具、沉淀方法，但制度性关闭本体改造。
 
-> 架构、机制与评估见技术报告：[`architecture.md`](architecture.md)（公开脱敏版，描述思路，不含实现细节；未经同行评审，作者主导、AI 辅助整理）。
+> 架构、机制与评估见技术报告：[`docs/architecture.md`](docs/architecture.md)（公开脱敏版，描述思路，不含实现细节；未经同行评审，作者主导、AI 辅助整理）。
 
 ## 支持范围
 
