@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新星之火 XXZH · 工程仿真智能体</title>
+<meta name="description" content="新星之火 XXZH：运行在本地 Windows 的工程仿真智能体。用一句话发起任务，由大模型驱动 Abaqus / ANSYS MAPDL / COMSOL 完成建模、求解、后处理与报告交付。0.3 尝鲜版免费下载。">
+<meta property="og:title" content="新星之火 XXZH · 工程仿真智能体">
+<meta property="og:description" content="本地 Windows · 自然语言驱动 Abaqus / ANSYS / COMSOL · 过程可审计、结果可复核。0.3 尝鲜版免费下载。">
+<meta property="og:image" content="assets/icon-512.png">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="新星之火 XXZH">
+      <img src="assets/logo.png" alt="" class="brand-logo">
+      <span class="brand-name">新星之火 <b>XXZH</b></span>
+    </a>
+    <nav class="nav-links" aria-label="页面导航">
+      <a href="#features">能力</a>
+      <a href="#solvers">支持</a>
+      <a href="#evidence">证据</a>
+      <a href="#download">下载</a>
+      <a href="#license">授权</a>
+      <a href="#docs">文档</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#download">免费下载</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <img class="hero-logo" src="assets/logo.png" alt="新星之火标志">
+    <p class="eyebrow hero-eyebrow">工程仿真智能体 · 本地 Windows</p>
+    <h1>新星之火，让每一次仿真更简单</h1>
+    <p class="lead">用一句话发起任务，由大模型驱动 Abaqus / ANSYS MAPDL / COMSOL 完成建模、求解、后处理与报告交付。过程可审计，结果可复核。</p>
+    <div class="actions">
+      <a class="btn btn-primary btn-lg" href="#download">免费下载 0.3 尝鲜版</a>
+      <a class="btn btn-ghost btn-lg" href="https://github.com/XingXingZhiHuo-Y/xxzh-cae-agent/blob/main/docs/architecture.md" target="_blank" rel="noopener">阅读技术报告</a>
+    </div>
+    <p class="meta">0.3 尝鲜版免费 · 每台设备 5 次问答试用，之后通过邮箱找开发者免费领取授权码 · 本地运行</p>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="wrap">
+    <p class="eyebrow">它是怎么工作的</p>
+    <h2>把能力放在模型外面，把过程留在你眼前</h2>
+    <div class="grid3">
+      <article class="card">
+        <h3>工具外置</h3>
+        <p>对模型只暴露少量「器官」，具体能力按需查目录、以独立程序执行。模型不应知道全部实现细节，也不必知道。</p>
+      </article>
+      <article class="card">
+        <h3>可审计交付</h3>
+        <p>执行块流式可见，失败带下一步；报告可追溯，发布包做签名与逐文件哈希校验。</p>
+      </article>
+      <article class="card">
+        <h3>受限自进化</h3>
+        <p>允许任务内造工具、沉淀方法，但制度性关闭本体改造——能力可以长，边界不能松。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="solvers" class="section section-soft">
+  <div class="wrap">
+    <p class="eyebrow">支持范围</p>
+    <h2>三款主流求解器</h2>
+    <div class="solver-list">
+      <div class="solver">
+        <span class="solver-name">SIMULIA Abaqus</span>
+        <span class="solver-desc">前后处理、提交求解、监控、读取结果</span>
+      </div>
+      <div class="solver">
+        <span class="solver-name">ANSYS MAPDL</span>
+        <span class="solver-desc">批处理 / 会话链路</span>
+      </div>
+      <div class="solver">
+        <span class="solver-name">COMSOL Multiphysics</span>
+        <span class="solver-desc">首次需建桥环境，随包 Python 可直接作基础</span>
+      </div>
+    </div>
+    <p class="note">其它软件暂不支持；「自助添加新设备」为后续功能。</p>
+  </div>
+</section>
+
+<section id="evidence" class="section">
+  <div class="wrap">
+    <p class="eyebrow">真机记录</p>
+    <h2>不是演示截图，是可复核的运行记录</h2>
+    <div class="evidence">
+      <div class="evidence-text">
+        <ul class="stats">
+          <li><b>95 万行</b><span>模型文件关键信息 5 次调用 3.32 s 提取</span></li>
+          <li><b>31 页</b><span>论文复现：现场自造 461 行三场耦合有限元内核，5 个算例中 4 个通过 ≤10% 判据</span></li>
+          <li><b>3 次</b><span>公开复现案例真机独立复跑结果一致，单元级四门槛全部通过</span></li>
+        </ul>
+        <a class="text-link" href="https://github.com/XingXingZhiHuo-Y/xxzh-cae-agent/tree/main/examples/hydro_phasefield" target="_blank" rel="noopener">查看可独立复跑的案例 →</a>
+      </div>
+      <figure class="shot">
+        <img src="assets/screenshot-main.png" alt="新星之火主界面">
+      </figure>
+    </div>
+    <p class="note">数字来自真实运行记录，规模与口径以技术报告为准。</p>
+  </div>
+</section>
+
+<section id="download" class="section section-soft">
+  <div class="wrap">
+    <p class="eyebrow">下载</p>
+    <h2>0.3 尝鲜版</h2>
+    <p class="pkg">XinXingZhiHuoV0.3.zip <span>约 310 MB · build 20261204-0001</span></p>
+
+    <div class="downloads">
+      <div class="dl-row">
+        <div class="dl-name">百度网盘</div>
+        <div class="dl-code">提取码 <b>xxzh</b></div>
+        <a class="btn btn-outline" href="https://pan.baidu.com/s/1vcKFGyTUsbNb1tLS5xOF5g?pwd=xxzh" target="_blank" rel="noopener">前往下载</a>
+      </div>
+      <div class="dl-row">
+        <div class="dl-name">夸克网盘</div>
+        <div class="dl-code">提取码 <b>uZHS</b></div>
+        <a class="btn btn-outline" href="https://pan.quark.cn/s/a71f52666291" target="_blank" rel="noopener">前往下载</a>
+      </div>
+      <div class="dl-row">
+        <div class="dl-name">迅雷网盘</div>
+        <div class="dl-code">提取码 <b>s9em</b></div>
+        <a class="btn btn-outline" href="https://pan.xunlei.com/s/VP80wkXIw2MNqgBiNejLojk6A1#" target="_blank" rel="noopener">前往下载</a>
+      </div>
+    </div>
+
+    <div class="sha">
+      <span class="sha-label">SHA-256</span>
+      <code id="sha">6c526187787a6051da810907792e8ee79add24be7bc2b3b63a244678126c5cd5</code>
+      <button class="btn btn-mini" type="button" id="copy-btn">复制</button>
+    </div>
+    <p class="note">下载后请先核对 SHA-256；请只从以上渠道下载，谨防镜像投毒。解压后运行 <code>XinXingZhiHuoV0.3.exe</code>，首次启动需配置大模型 API Key（见软件内 帮助 → APIKEY 获取）。</p>
+  </div>
+</section>
+
+<section id="license" class="section">
+  <div class="wrap">
+    <p class="eyebrow">授权与费用</p>
+    <h2>免费试用，用尽后邮件申请</h2>
+    <div class="license-grid">
+      <ol class="steps">
+        <li>安装并打开软件，每台设备可免费试用 <b>5 次问答</b>。</li>
+        <li>试用用尽后，激活窗口会显示本机机器码，点「复制」。</li>
+        <li>发邮件至 <a href="mailto:xxzh.shun@qq.com">xxzh.shun@qq.com</a>，附机器码与 build 号（软件内 帮助 → 关于 可查）。</li>
+        <li>收到授权码后，粘贴到激活窗口，点「激活」。</li>
+      </ol>
+      <aside class="free-card">
+        <div class="free-num">5</div>
+        <div class="free-text">次免费问答<br>每台设备</div>
+      </aside>
+    </div>
+    <p class="note">授权码仅授权当前 0.3 尝鲜版，与机器码绑定，不可转让；不适用于后续版本。</p>
+  </div>
+</section>
+
+<section id="docs" class="section section-soft">
+  <div class="wrap">
+    <p class="eyebrow">文档与代码</p>
+    <h2>想看细节，从这里开始</h2>
+    <div class="doc-list">
+      <a class="doc" href="https://github.com/XingXingZhiHuo-Y/xxzh-cae-agent/blob/main/docs/architecture.md" target="_blank" rel="noopener">
+        <b>架构技术报告</b>
+        <span>公开脱敏版，描述思路与机制，不含实现细节；未经同行评审，作者主导、AI 辅助整理。</span>
+      </a>
+      <a class="doc" href="https://github.com/XingXingZhiHuo-Y/xxzh-cae-agent/tree/main/examples/hydro_phasefield" target="_blank" rel="noopener">
+        <b>复现案例</b>
+        <span>复合材料吸湿环境相场断裂：自研有限元内核、算例脚本、验证数据与脱敏报告，可独立复跑（代码 MIT）。</span>
+      </a>
+      <a class="doc" href="https://github.com/XingXingZhiHuo-Y/xxzh-cae-agent" target="_blank" rel="noopener">
+        <b>GitHub 仓库</b>
+        <span>软件闭源；仓库只放技术报告、说明与发布信息。</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="wrap narrow">
+    <p class="eyebrow">常见问题</p>
+    <h2>FAQ</h2>
+    <details>
+      <summary>开源吗？</summary>
+      <p>不开源。仓库只放架构技术报告、说明与发布信息；软件为闭源软件。</p>
+    </details>
+    <details>
+      <summary>收费吗？怎么获得授权？</summary>
+      <p>0.3 尝鲜版免费，每台设备 5 次问答试用；用尽后发邮件至 xxzh.shun@qq.com 申请授权码，授权码仅适用于当前 0.3 尝鲜版。</p>
+    </details>
+    <details>
+      <summary>需要联网吗？</summary>
+      <p>需要配置大模型 API（DeepSeek / 智谱 GLM）；求解器在本机运行，不依赖额外平台账号。</p>
+    </details>
+    <details>
+      <summary>支持哪些系统？</summary>
+      <p>Windows；具体求解器版本以发布说明为准。</p>
+    </details>
+    <details>
+      <summary>仿真结果可信吗？</summary>
+      <p>软件强调过程可审计、结果可复核，但仿真结果受模型假设、参数与边界条件影响，最终仍需工程师按工程规范独立判断。</p>
+    </details>
+    <details>
+      <summary>下载后怎么开始？</summary>
+      <p>解压后运行 XinXingZhiHuoV0.3.exe；在 帮助 → APIKEY 获取 中配置模型服务，再到 设置 → 环境自检 确认已安装的求解器。</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="" class="footer-logo">
+      <span>新星之火 XXZH</span>
+    </div>
+    <div class="footer-contact">
+      <a href="mailto:xxzh.shun@qq.com">xxzh.shun@qq.com</a>
+      <span>抖音群 450798451649</span>
+    </div>
+  </div>
+  <div class="wrap footer-fine">
+    <p>软件闭源；仿真结果需工程师复核，不构成工程结论。</p>
+    <p>© 2026 杨通顺（新星之火）</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById('copy-btn');
+  var code = document.getElementById('sha');
+  if (!btn || !code) return;
+  btn.addEventListener('click', function () {
+    var text = code.textContent.trim();
+    var done = function () {
+      btn.textContent = '已复制';
+      setTimeout(function () { btn.textContent = '复制'; }, 1500);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () {});
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
