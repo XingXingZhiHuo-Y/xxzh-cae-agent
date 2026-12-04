@@ -2,9 +2,9 @@
 
 > 把"一句话发起仿真"变成"过程可审计、结果可复核"的工程交付。
 >
-> **状态：内测中，下载即将开放。** 架构技术报告已公开，见 [`docs/architecture.md`](docs/architecture.md)。
+> **状态：0.3 尝鲜版已开放下载（免费）。** 架构技术报告已公开，见 [`docs/architecture.md`](docs/architecture.md)。
 
-![status](https://img.shields.io/badge/status-private%20beta-orange)
+![status](https://img.shields.io/badge/status-open%20beta-orange)
 ![license](https://img.shields.io/badge/license-proprietary-lightgrey)
 
 > **本项目为闭源软件**。本仓库只公开**架构技术报告、说明与发布信息**，不包含任何源代码。
@@ -57,11 +57,21 @@
 - 授权码**仅授权当前 0.3 尝鲜版**，不适用于后续版本；后续版本政策另行说明。
 - 软件闭源，授权码与机器码绑定，不可转让。
 
-## 内测与下载
+## 下载（0.3 尝鲜版）
 
-- **当前状态**：内测中，下载即将开放。
-- **获取方式**：12 月 5 日开放下载（免费尝鲜）。
-- 开放下载后，这里会给出**唯一官方渠道**与 **SHA-256 校验值**；请只从官方渠道下载，谨防镜像投毒。
+安装包：**XinXingZhiHuoV0.3.zip**（约 310 MB，build `20261204-0001`），解压后运行 `XinXingZhiHuoV0.3.exe`。
+
+任选一个网盘下载：
+
+| 网盘 | 链接 | 提取码 |
+|---|---|---|
+| 百度网盘 | https://pan.baidu.com/s/1vcKFGyTUsbNb1tLS5xOF5g?pwd=xxzh | `xxzh` |
+| 夸克网盘 | https://pan.quark.cn/s/a71f52666291 | `uZHS` |
+| 迅雷网盘 | https://pan.xunlei.com/s/VP80wkXIw2MNqgBiNejLojk6A1# | `s9em` |
+
+- **SHA-256**（`XinXingZhiHuoV0.3.zip`）：`6c526187787a6051da810907792e8ee79add24be7bc2b3b63a244678126c5cd5`
+- 下载后请先核对 SHA-256；请只从以上渠道下载，谨防镜像投毒。
+- 首次启动需配置大模型 API Key（DeepSeek / 智谱 GLM），见软件内 `帮助 → APIKEY 获取`。
 
 ## 常见问题
 
