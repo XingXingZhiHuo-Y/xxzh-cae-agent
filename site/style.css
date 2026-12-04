@@ -109,6 +109,7 @@ code {
   justify-content: center;
   border: 1px solid transparent;
   border-radius: var(--site-radius);
+  font-family: inherit;
   font-size: 15px;
   line-height: 1;
   padding: 12px 20px;

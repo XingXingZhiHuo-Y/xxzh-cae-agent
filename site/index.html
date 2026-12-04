@@ -8,6 +8,8 @@
 <meta property="og:title" content="新星之火 XXZH · 工程仿真智能体">
 <meta property="og:description" content="本地 Windows · 自然语言驱动 Abaqus / ANSYS / COMSOL · 过程可审计、结果可复核。0.3 尝鲜版免费下载。">
 <meta property="og:image" content="assets/icon-512.png">
+<meta property="og:url" content="https://xxzhai.cn/">
+<link rel="canonical" href="https://xxzhai.cn/">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -43,6 +45,7 @@
     <div class="actions">
       <a class="btn btn-primary btn-lg" href="#download">免费下载 0.3 尝鲜版</a>
       <a class="btn btn-ghost btn-lg" href="https://github.com/XingXingZhiHuo-Y/xxzh-cae-agent/blob/main/docs/architecture.md" target="_blank" rel="noopener">阅读技术报告</a>
+      <button class="btn btn-ghost btn-lg" type="button" id="copy-url">复制官网链接</button>
     </div>
     <p class="meta">0.3 尝鲜版免费 · 每台设备 5 次问答试用，之后通过邮箱找开发者免费领取授权码 · 本地运行</p>
   </div>
@@ -238,14 +241,11 @@
 
 <script>
 (function () {
-  var btn = document.getElementById('copy-btn');
-  var code = document.getElementById('sha');
-  if (!btn || !code) return;
-  btn.addEventListener('click', function () {
-    var text = code.textContent.trim();
+  function copyText(text, btn, doneLabel) {
+    var original = btn.textContent;
     var done = function () {
-      btn.textContent = '已复制';
-      setTimeout(function () { btn.textContent = '复制'; }, 1500);
+      btn.textContent = doneLabel;
+      setTimeout(function () { btn.textContent = original; }, 1500);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () {});
@@ -257,7 +257,22 @@
       try { document.execCommand('copy'); done(); } catch (e) {}
       document.body.removeChild(ta);
     }
-  });
+  }
+
+  var shaBtn = document.getElementById('copy-btn');
+  var shaCode = document.getElementById('sha');
+  if (shaBtn && shaCode) {
+    shaBtn.addEventListener('click', function () {
+      copyText(shaCode.textContent.trim(), shaBtn, '已复制');
+    });
+  }
+
+  var urlBtn = document.getElementById('copy-url');
+  if (urlBtn) {
+    urlBtn.addEventListener('click', function () {
+      copyText(location.origin + '/', urlBtn, '已复制');
+    });
+  }
 })();
 </script>
 </body>
