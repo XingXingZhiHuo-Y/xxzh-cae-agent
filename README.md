@@ -59,7 +59,7 @@
 
 ## 下载（0.3 尝鲜版）
 
-在线主页：https://xxzhai-phez85beb7v.qoder.zone
+在线主页：https://xxzhai.cn （备用：https://xxzhai-phez85beb7v.qoder.zone）
 
 安装包：**XinXingZhiHuoV0.3.zip**（约 310 MB，build `20261204-0001`），解压后运行 `XinXingZhiHuoV0.3.exe`。
 
